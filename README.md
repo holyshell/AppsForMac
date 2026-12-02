@@ -189,6 +189,8 @@ macOS 平台除 App Store 外，还有包管理器 [Homebrew](https://brew.sh/)�
 - [OpenDisplay](https://github.com/peetzweg/opendisplay)：将 iPhone 或 iPad 作为 Mac 的扩展屏幕。
 
 - [Lap](https://github.com/julyx10/lap)：本地优先，以文件夹为中心的照片管理工具，跨平台。📍
+
+- [CleanBit](https://getcleanbit.app/zh/)：仅上架 Mac App Store 的沙盒磁盘清理工具，免 root、完全磁盘访问可选，删前逐项说明影响、敏感项与构建产物移至废纸篓，覆盖日常缓存、Xcode、包管理器、`node_modules` 及 Claude Code/Codex 会话，要求 macOS 15+（免费扫描与前 2 次清理，含付费功能）。
   
 ## Buy me a coffee
 <img width = "380" height = "400" src="https://raw.githubusercontent.com/holyshell/StudyNotes/refs/heads/master/images/justforfun.jpg">
