@@ -103,6 +103,7 @@ macOS 平台除 App Store 外，还有包管理器 [Homebrew](https://brew.sh/)�
 - [Zotero](https://www.zotero.org/)：文献综合管理工具，支持插件，跨平台；可选产品有 [Paperlib](https://paperlib.app/cn/) 。
 
 - [GIMP](https://www.gimp.org/)：专业级图片编辑工具，类似 Photoshop，跨平台；可选产品有 [Krita](https://krita.org/zh-cn/) 或 Web版 [Photopea](https://www.photopea.com/) 。📍
+- [DrawMini](https://drawmini.com)：免费的浏览器绘图工具，Windows 11 画图布局，无需账号，本地自动保存，可导出 PNG，跨平台。
 
 - [Inkscape](https://inkscape.org/)：专业级矢量图编辑工具，类似 Illustrator，跨平台。📍
 
