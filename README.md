@@ -42,6 +42,8 @@ macOS 平台除 App Store 外，还有包管理器 [Homebrew](https://brew.sh/)�
 
 - [Raycast](https://www.raycast.com)：综合效率工具，支持插件，可替代很多独立软件，含付费功能；可选产品有 [Tinycast](https://github.com/abue-ammar/tinycast)。📍
 
+- [ReMynd](https://remyndai.com)：macOS 和 Windows 桌面应用，为你和你的 AI 智能体提供本地的电脑"影像记忆"，支持本地转录、零数据保留的云端 AI，以及免费的 MCP/CLI 访问。
+
 - [Squirrel](https://github.com/rime/squirrel)：鼠须管输入法，支持高度自定义，跨平台，配置和字库可使用 [rime-ice](https://github.com/iDvel/rime-ice) ；可选产品有 [Fcitx](https://fcitx-contrib.github.io/docs/) 。📍
 
 - [Snipaste](https://zh.snipaste.com/)：截图工具，支持贴图、标注、取色等，跨平台；可选产品有 [Flameshot](https://flameshot.org/)、[Snow-Shot](https://github.com/mg-chao/snow-shot)。
