@@ -190,7 +190,7 @@ macOS 平台除 App Store 外，还有包管理器 [Homebrew](https://brew.sh/)�
 
 - [Lap](https://github.com/julyx10/lap)：本地优先，以文件夹为中心的照片管理工具，跨平台。📍
 
-- [Headphone Control](https://kulaklikkontrol.github.io/)：免费原生 macOS 14+ 菜单栏 Sony 蓝牙耳机控制工具（支持电量估算、降噪/环境音模式、多点连接切换与 EQ，目前仅在 WH-1000XM5 实体硬件测试，其他型号未测试、兼容性未确认）。
+- [Headphone Dial](https://github.com/kulaklikkontrol/headphone-dial)：免费开源的 macOS 14+ 原生菜单栏工具，用于控制 Sony 蓝牙耳机：降噪/环境音模式、EQ、电量，以及在 Mac 与 iPhone 之间一键切换音频（已在 WH-1000XM5 上测试）。
   
 ## Buy me a coffee
 <img width = "380" height = "400" src="https://raw.githubusercontent.com/holyshell/StudyNotes/refs/heads/master/images/justforfun.jpg">
