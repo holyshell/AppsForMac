@@ -116,6 +116,8 @@ macOS 平台除 App Store 外，还有包管理器 [Homebrew](https://brew.sh/)�
 
 - [MOS](https://github.com/Caldis/Mos)：鼠标增强工具，平滑鼠标滚动；可选产品有 [Mac-mouse-fix](https://macmousefix.com/) 。📍
 
+- [Selkie](https://yorben.me/selkie/)：触控板增强工具，按住一个键，在触控板边缘滑动即可调节音量和亮度，[开源](https://github.com/Yvsleyen00941/Selkie)免费。
+
 - [HandBrake](https://handbrake.fr/)：视频转码器，支持视频格式转换和压缩，跨平台；可选产品有 [Shutter Encoder](https://www.shutterencoder.com/)。📍
 
 - [Joplin](https://joplinapp.org/)：基于 Markdown 的笔记工具，跨平台；可选产品有 [MiaoYan](https://github.com/tw93/MiaoYan)、[MarkEdit](https://github.com/MarkEdit-app/MarkEdit) 。📍
