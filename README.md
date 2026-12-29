@@ -190,6 +190,10 @@ macOS 平台除 App Store 外，还有包管理器 [Homebrew](https://brew.sh/)�
 
 - [Lap](https://github.com/julyx10/lap)：本地优先，以文件夹为中心的照片管理工具，跨平台。📍
   
+- [SWizardNeo](https://github.com/SSStingg/SWizardNeo)：Mac 与 Nintendo Switch 之间传文件/装游戏的开源免费工具，MTP、DBIbackend、FTP、Hekate USB 四种模式，支持一键升级 SD 卡整合包，14 种语言。
+
+- [Papack](https://github.com/SSStingg/Papack)：把 Mac 应用连同数据一起迁移到外置硬盘的开源免费工具，带一键清理与微信/QQ 专清，14 种语言。
+
 ## Buy me a coffee
 <img width = "380" height = "400" src="https://raw.githubusercontent.com/holyshell/StudyNotes/refs/heads/master/images/justforfun.jpg">
 
