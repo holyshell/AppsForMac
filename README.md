@@ -190,6 +190,8 @@ macOS 平台除 App Store 外，还有包管理器 [Homebrew](https://brew.sh/)�
 
 - [Lap](https://github.com/julyx10/lap)：本地优先，以文件夹为中心的照片管理工具，跨平台。📍
   
+- [FineDot](https://finedot.app/zh/)：原生 Apple Silicon Mac-to-Mac 远程桌面，支持 4:2:2 10-bit 清晰文字、最高 120 Hz 顺滑滚屏、原生输入法切换、双向图文剪贴板与局域网/Tailscale 端到端直连（无云中继，支持买断制）。
+
 ## Buy me a coffee
 <img width = "380" height = "400" src="https://raw.githubusercontent.com/holyshell/StudyNotes/refs/heads/master/images/justforfun.jpg">
 
